@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Maket Atölyesi | Sanatın Küçük Dünyası</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Genel Tasarım */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+        }
+
+        /* Hero Bölümü */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=1350&q=80'); /* Örnek maket görseli */
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .hero h1 { font-size: 3rem; margin: 0; }
+        .hero p { font-size: 1.2rem; opacity: 0.9; }
+
+        /* Galeri / İçerik */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #ff9800;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        /* İletişim Formu */
+        .contact-form {
+            background: #1a1a1a;
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: none;
+        }
+
+        .btn {
+            background-color: #ff9800;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MODEL MAKET</h1>
+    <nav>
+        <a href="#galeri">Koleksiyon</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hayallerinizi Ölçeklendiriyoruz</h1>
+    <p>Detaylarda gizli olan sanatın adresi.</p>
+</div>
+
+<div class="container">
+    <h2 class="section-title" id="galeri">Öne Çıkan Çalışmalar</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513384312027-9fa69a360337?w=500&q=80" alt="Maket Araba">
+            <div class="card-content">
+                <h3>Klasik Otomobiller</h3>
+                <p>1:24 ölçekli, el işçiliği ile detaylandırılmış klasik model araçlar.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?w=500&q=80" alt="Maket Uçak">
+            <div class="card-content">
+                <h3>Havacılık Serisi</h3>
+                <p>İkinci Dünya Savaşı'ndan günümüze efsaneleşmiş uçak modelleri.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544652478-6653e09f18a2?w=500&q=80" alt="Diorama">
+            <div class="card-content">
+                <h3>Diorama Çalışmaları</h3>
+                <p>Hikayesi olan, gerçekçi yaşam alanları ve savaş sahneleri.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-form" id="iletisim">
+        <h2>Bize Ulaşın</h2>
+        <p>Özel sipariş veya bilgi almak için mesaj bırakabilirsiniz.</p>
+        <form>
+            <input type="text" placeholder="Adınız Soyadınız">
+            <input type="email" placeholder="E-posta Adresiniz">
+            <textarea rows="5" placeholder="Mesajınız"></textarea>
+            <button type="button" class="btn">Gönder</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    &copy; 2024 Model Maket Atölyesi. Tüm Hakları Saklıdır.
+</footer>
+
+</body>
+</html>
